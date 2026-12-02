@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use xTALK, please cite the software and the associated manuscript."
+title: "xTALK"
+abstract: >-
+  An open-source tool for detecting and filtering Leu/Ile cross-talk peptides in
+  DIA-based protein quantification, with total protein approach (TPA) abundance
+  estimation before and after filtering.
+type: software
+authors:
+  - family-names: "Gadara"
+    given-names: "Darshak"
+    affiliation: "Division of Translational and Clinical Pharmacology, Cincinnati Children's Hospital Medical Center, Cincinnati, OH, USA"
+  - family-names: "Shaffer"
+    given-names: "Griffin"
+    affiliation: "College of Medicine, University of Cincinnati, Cincinnati, OH, USA"
+  - family-names: "Prasad"
+    given-names: "Bhagwat"
+    affiliation: "Division of Translational and Clinical Pharmacology, Cincinnati Children's Hospital Medical Center, Cincinnati, OH, USA"
+license: MIT
+repository-code: "https://github.com/darshakgadara/xTALK"
+keywords:
+  - proteomics
+  - data-independent acquisition
+  - peptide cross-talk
+  - leucine
+  - isoleucine
+  - total protein approach
+  - DIA-NN
